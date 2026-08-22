@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AES Secure File</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        <div class="logo-icon">
+            🔐
+        </div>
+
+        <div>
+
+            <span>AES Secure File</span>
+
+            <small>
+                FILE ENCRYPTION SYSTEM
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div class="nav-links">
+
+        <a href="#home">Home</a>
+
+        <a href="#features">Features</a>
+
+        <a href="#encryption">Encrypt</a>
+
+        <a href="#about">About AES</a>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="hero-content">
+
+        <div class="security-badge">
+            🛡 AES-256 SECURE ENCRYPTION
+        </div>
+
+        <h1>
+
+            Protect Your Files
+
+            <span>With AES Encryption</span>
+
+        </h1>
+
+        <p>
+
+            A simple and secure file encryption
+            system that protects your important
+            files using the Advanced Encryption
+            Standard (AES).
+
+        </p>
+
+        <a
+            href="#encryption"
+            class="primary-btn"
+        >
+            🔐 Start Encrypting
+        </a>
+
+    </div>
+
+
+    <div class="hero-security">
+
+        <div class="orbit orbit1"></div>
+
+        <div class="orbit orbit2"></div>
+
+        <div class="security-circle">
+
+            <div class="lock">
+                🔒
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+    <div class="stat">
+
+        <h2>256-bit</h2>
+
+        <p>
+            Encryption Key
+        </p>
+
+    </div>
+
+
+    <div class="stat">
+
+        <h2>AES</h2>
+
+        <p>
+            Encryption Standard
+        </p>
+
+    </div>
+
+
+    <div class="stat">
+
+        <h2>2-Way</h2>
+
+        <p>
+            Encrypt & Decrypt
+        </p>
+
+    </div>
+
+
+    <div class="stat">
+
+        <h2>100%</h2>
+
+        <p>
+            Local Processing
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FEATURES ================= -->
+
+<section
+    class="section"
+    id="features"
+>
+
+    <div class="section-heading">
+
+        <span>SECURITY FEATURES</span>
+
+        <h2>
+            Simple. Secure. Powerful.
+        </h2>
+
+        <p>
+
+            Everything you need to protect
+            your files using AES encryption.
+
+        </p>
+
+    </div>
+
+
+    <div class="feature-grid">
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                🔐
+            </div>
+
+            <h3>
+                AES-256
+            </h3>
+
+            <p>
+                Uses AES-256 encryption to
+                protect your files.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                🔑
+            </div>
+
+            <h3>
+                Password Protected
+            </h3>
+
+            <p>
+                Your password is used to
+                generate the encryption key.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                📁
+            </div>
+
+            <h3>
+                File Support
+            </h3>
+
+            <p>
+                Encrypt and decrypt different
+                types of files.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+                ⚡
+            </div>
+
+            <h3>
+                Fast Processing
+            </h3>
+
+            <p>
+                Files are processed quickly
+                using the local server.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ENCRYPTION ================= -->
+
+<section
+    class="encryption-section"
+    id="encryption"
+>
+
+    <div class="section-heading">
+
+        <span>FILE SECURITY</span>
+
+        <h2>
+            Encrypt & Decrypt Files
+        </h2>
+
+        <p>
+            Select a file, enter your password,
+            and securely process your file.
+        </p>
+
+    </div>
+
+
+    <div class="encryption-container">
+
+
+        <!-- ================= ENCRYPT ================= -->
+
+        <div class="security-card">
+
+            <div class="card-header">
+
+                <div class="card-icon encrypt-icon">
+                    🔒
+                </div>
+
+                <div>
+
+                    <h3>
+                        Encrypt File
+                    </h3>
+
+                    <p>
+                        Convert your file into
+                        encrypted format.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <label>
+                Select File
+            </label>
+
+
+            <div class="file-upload">
+
+                <input
+                    type="file"
+                    id="encryptFile"
+                >
+
+                <label
+                    for="encryptFile"
+                    class="upload-label"
+                >
+
+                    <div class="upload-icon">
+                        📁
+                    </div>
+
+                    <strong>
+                        Click to select a file
+                    </strong>
+
+                    <small>
+                        Any file type is supported
+                    </small>
+
+                </label>
+
+            </div>
+
+
+            <div
+                id="encryptFileName"
+                class="selected-file"
+            >
+                No file selected
+            </div>
+
+
+            <label>
+                Encryption Password
+            </label>
+
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="encryptPassword"
+                    placeholder="Enter encryption password"
+                >
+
+                <button
+                    type="button"
+                    class="eye-btn"
+                    id="encryptEye"
+                >
+                    👁
+                </button>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="action-btn"
+                id="encryptButton"
+            >
+                🔒 Encrypt File
+            </button>
+
+
+            <label>
+                Cipher Text
+            </label>
+
+
+            <textarea
+                id="encryptResult"
+                readonly
+                placeholder="Ciphertext will appear here..."
+            ></textarea>
+
+
+            <button
+                type="button"
+                class="copy-btn"
+                id="copyButton"
+            >
+                📋 Copy Ciphertext
+            </button>
+
+
+            <button
+                type="button"
+                class="action-btn"
+                id="downloadButton"
+            >
+                💾 Download Encrypted File
+            </button>
+
+
+        </div>
+
+
+
+        <!-- ================= DECRYPT ================= -->
+
+        <div class="security-card">
+
+            <div class="card-header">
+
+                <div class="card-icon decrypt-icon">
+                    🔓
+                </div>
+
+                <div>
+
+                    <h3>
+                        Decrypt File
+                    </h3>
+
+                    <p>
+                        Restore your original file.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <label>
+                Select Encrypted File
+            </label>
+
+
+            <div class="file-upload">
+
+                <input
+                    type="file"
+                    id="decryptFile"
+                    accept=".aes,*/*"
+                >
+
+                <label
+                    for="decryptFile"
+                    class="upload-label"
+                >
+
+                    <div class="upload-icon">
+                        🔐
+                    </div>
+
+                    <strong>
+                        Click to select .aes file
+                    </strong>
+
+                    <small>
+                        Select your encrypted file
+                    </small>
+
+                </label>
+
+            </div>
+
+
+            <div
+                id="decryptFileName"
+                class="selected-file"
+            >
+                No encrypted file selected
+            </div>
+
+
+            <label>
+                Decryption Password
+            </label>
+
+
+            <div class="password-box">
+
+                <input
+                    type="password"
+                    id="decryptPassword"
+                    placeholder="Enter decryption password"
+                >
+
+                <button
+                    type="button"
+                    class="eye-btn"
+                    id="decryptEye"
+                >
+                    👁
+                </button>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="action-btn decrypt-btn"
+                id="decryptButton"
+            >
+                🔓 Decrypt File
+            </button>
+
+
+            <label>
+                Decrypted Content
+            </label>
+
+
+            <textarea
+                id="decryptResult"
+                readonly
+                placeholder="Decrypted information will appear here..."
+            ></textarea>
+
+
+            <button
+                type="button"
+                class="action-btn"
+                id="downloadDecryptedButton"
+            >
+                📥 Download Decrypted File
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= STEPS ================= -->
+
+<section class="section">
+
+    <div class="section-heading">
+
+        <span>HOW IT WORKS</span>
+
+        <h2>
+            Four Simple Steps
+        </h2>
+
+    </div>
+
+
+    <div class="steps">
+
+
+        <div class="step">
+
+            <div class="step-number">
+                01
+            </div>
+
+            <h3>
+                Select File
+            </h3>
+
+            <p>
+                Choose the file you want
+                to protect.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">
+                02
+            </div>
+
+            <h3>
+                Enter Password
+            </h3>
+
+            <p>
+                Enter a password for
+                encryption.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">
+                03
+            </div>
+
+            <h3>
+                Encrypt
+            </h3>
+
+            <p>
+                AES securely encrypts
+                your file.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">
+                04
+            </div>
+
+            <h3>
+                Download
+            </h3>
+
+            <p>
+                Download your encrypted
+                or decrypted file.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ABOUT AES ================= -->
+
+<section
+    class="about-aes"
+    id="about"
+>
+
+    <div class="about-content">
+
+        <span>ABOUT AES</span>
+
+        <h2>
+            Advanced Encryption Standard
+        </h2>
+
+        <p>
+
+            AES is a symmetric encryption
+            algorithm widely used to protect
+            digital information.
+
+        </p>
+
+        <p>
+
+            In this project, AES-256 is used
+            to encrypt and decrypt files using
+            a password-based key.
+
+        </p>
+
+    </div>
+
+
+    <div class="aes-box">
+
+        <div class="aes-item">
+
+            <strong>128</strong>
+
+            <span>
+                AES Block
+            </span>
+
+        </div>
+
+
+        <div class="aes-item active">
+
+            <strong>256</strong>
+
+            <span>
+                Key Bits
+            </span>
+
+        </div>
+
+
+        <div class="aes-item">
+
+            <strong>14</strong>
+
+            <span>
+                Rounds
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+        🔐 AES Secure File
+    </div>
+
+    <p>
+        Secure your files with AES-256 encryption.
+    </p>
+
+    <p class="copyright">
+        © 2026 AES Secure File | BTech Cryptography Project
+    </p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
